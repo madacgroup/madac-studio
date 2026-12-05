@@ -4,7 +4,7 @@
 sempre atualizados automaticamente.
 
 <p align="center">
-  <a href="https://github.com/madacgroup/madac-blender/releases/latest/download/MADAC-Studio-Setup.exe">
+  <a href="https://github.com/madacgroup/madac-studio/releases/latest/download/MADAC-Studio-Setup.exe">
     <img src="https://img.shields.io/badge/%E2%AC%87%20Baixar%20MADAC%20Studio-Windows%2064%20bits-f08a24?style=for-the-badge" alt="Baixar MADAC Studio for Blender para Windows" height="44">
   </a>
 </p>
